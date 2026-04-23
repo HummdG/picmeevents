@@ -21,11 +21,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.VERCEL_URL
-      ? `https://${process.env.VERCEL_URL}`
-      : 'http://localhost:3000'
-  ),
+  metadataBase: new URL('https://picmeevents.vercel.app'),
   title: 'Pic Me Events | Luxury Event Styling & Experiences',
   description:
     'Bespoke event styling, luxury installations, and unforgettable experiences. Pic Me Events crafts extraordinary moments for weddings, birthdays, and celebrations.',
