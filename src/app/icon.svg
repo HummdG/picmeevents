@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Black background -->
+  <rect width="32" height="32" fill="#0A0A0A"/>
+  <!-- Outer gold circle ring matching logo motif -->
+  <circle cx="16" cy="16" r="14" fill="none" stroke="#C9A84C" stroke-width="0.9"/>
+  <!-- Inner subtle ring for depth -->
+  <circle cx="16" cy="16" r="11" fill="none" stroke="#C9A84C" stroke-width="0.35" opacity="0.4"/>
+  <!-- PM monogram centred -->
+  <text
+    x="16"
+    y="20.5"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="11.5"
+    font-weight="600"
+    fill="#C9A84C"
+    letter-spacing="0.5"
+  >PM</text>
+</svg>
